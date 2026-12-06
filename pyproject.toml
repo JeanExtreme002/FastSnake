@@ -3,7 +3,7 @@ name = "FastSnake"
 dynamic = ["version"]
 description = "A Python Helper CLI for Competitive Programming"
 authors = [
-    { name = "Jean Loui Bernard Silva de Jesus", email = "jeanextreme002@gmail.com" },
+    { name = "Jean Loui Bernard Silva de Jesus", email = "contact@jeanloui.dev" },
 ]
 license = "MIT"
 readme = "README.md"
